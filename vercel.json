@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "functions": {
+    "api/workspace.py": {
+      "maxDuration": 30,
+      "includeFiles": "lib/**"
+    },
+    "api/sample.py": {
+      "maxDuration": 10
+    }
+  }
+}
