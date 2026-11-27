@@ -1,0 +1,32 @@
+{
+  "repository": "JustJao1/api-studio",
+  "snapshot": "d674987f2f980a3fe6b58e69400eadf8d7ce474a",
+  "scope": "Histórico alcançável a partir do commit preservado, tal como retornado pela API GitHub; datas e autorias são metadados Git, não certificação jurídica.",
+  "complete": true,
+  "entries": [
+    {
+      "commit": "d674987f2f980a3fe6b58e69400eadf8d7ce474a",
+      "author_login": "JustJao1",
+      "author_date": "2026-11-27T00:27:46Z",
+      "committer_date": "2026-11-27T00:27:46Z",
+      "subject": "Use project-specific browser tab icon",
+      "signature_verified": false
+    },
+    {
+      "commit": "14503aa5034b01d96707fbbe5ff590f59be379c4",
+      "author_login": "JustJao1",
+      "author_date": "2026-11-26T18:07:20Z",
+      "committer_date": "2026-11-26T18:07:20Z",
+      "subject": "Publish standalone source and verification workflow",
+      "signature_verified": false
+    },
+    {
+      "commit": "ef56dc353b6f56dfc26a2d7a6887870caa758c7e",
+      "author_login": "JustJao1",
+      "author_date": "2026-11-26T18:03:34Z",
+      "committer_date": "2026-11-26T18:03:34Z",
+      "subject": "Initialize project documentation",
+      "signature_verified": false
+    }
+  ]
+}
