@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "data_local": "2026-11-26",
+  "responsavel": "João Victor da Silva (JustJao1)",
+  "repositorio": "JustJao1/api-studio",
+  "commit": "d674987f2f980a3fe6b58e69400eadf8d7ce474a",
+  "git_tree": "73ecddc796bdacdf59b5693c3d05169d1fd8efc3",
+  "escopo": "Inventário de todos os arquivos rastreados no commit; SHA-256 do JSON compacto UTF-8 de inventario_git, não do código completo. Hash de conteúdo da amostra calculado sobre bytes originais. Exclui dados privados, arquivos não rastreados, conteúdo externo e objetos LFS não materializados.",
+  "sha256_inventario_git": "df0459b984b299d41789b894ab837690cf0845b8f14956e1ca6622f8b768f13d",
+  "hashes_conteudo": [
+    {
+      "path": "public/index.html",
+      "bytes": 38298,
+      "sha256": "8164667da8d6a23b92086f1ac8fac70d99480197f8f27e5ff71d5875643712e5"
+    }
+  ],
+  "auditoria_preliminar_licencas": "THIRD_PARTY_NOTICES.md identifica Google Fonts externos; requirements.txt indica biblioteca padrão Python. Confirmar fontes, ativos e termos dos endpoints de terceiros.",
+  "inventario_git": [
+    [
+      ".github/workflows/verify.yml",
+      "100644",
+      "blob",
+      "67dc56fd92692061512c41ac0e4c1277dc7a9f0c",
+      399
+    ],
+    [
+      ".gitignore",
+      "100644",
+      "blob",
+      "227589229f99ca4edd6b7e136bda91c76967de9a",
+      56
+    ],
+    [
+      "OWNERSHIP.md",
+      "100644",
+      "blob",
+      "85ea17c6580f9068abdb29ab71aedc7ba91f36f2",
+      356
+    ],
+    [
+      "README.md",
+      "100644",
+      "blob",
+      "eca207c511fd13ae8d10f12e47eed2187cdefc74",
+      1183
+    ],
+    [
+      "THIRD_PARTY_NOTICES.md",
+      "100644",
+      "blob",
+      "2c6d62d49360b2f0ce74d3a78b38708402b6080c",
+      139
+    ],
+    [
+      "api/sample.py",
+      "100644",
+      "blob",
+      "b7ae724af307aae67429f51cb2fe3cb5e84a81bb",
+      1307
+    ],
+    [
+      "api/workspace.py",
+      "100644",
+      "blob",
+      "6b174e1433a006ef3a3ad552f5a615a125dc4e2e",
+      4546
+    ],
+    [
+      "lib/engine.py",
+      "100644",
+      "blob",
+      "a6bb1facfbedf9efb3075e7c24c4ffea9d900caf",
+      11304
+    ],
+    [
+      "lib/workspace_core.py",
+      "100644",
+      "blob",
+      "fe03089b0e39c69685108ee726bd38a9df23a362",
+      2363
+    ],
+    [
+      "public/base.css",
+      "100644",
+      "blob",
+      "2c2cb0b49515cf747d955f045f442a0146eeea0f",
+      1805
+    ],
+    [
+      "public/common.js",
+      "100644",
+      "blob",
+      "dc515e42dada01757c2c07e6ac4ac59ed6603fab",
+      2978
+    ],
+    [
+      "public/index.html",
+      "100644",
+      "blob",
+      "4ba510c882ae7b31d666595d679b15eff0b18126",
+      38298
+    ],
+    [
+      "public/polish.css",
+      "100644",
+      "blob",
+      "e83c7a1977eca0ad169d44a8d6395ca02ae00677",
+      2802
+    ],
+    [
+      "public/polish.js",
+      "100644",
+      "blob",
+      "ecc3fa51f706d9417f319caec1143c0b406e5f1b",
+      3449
+    ],
+    [
+      "requirements.txt",
+      "100644",
+      "blob",
+      "b7c72a67b2a8e676950be23fbaa8307c8bfdd94b",
+      25
+    ],
+    [
+      "run.py",
+      "100644",
+      "blob",
+      "dc92c6dfa2a74350212e4951dac1acf129b0256b",
+      1489
+    ],
+    [
+      "tests/test_workspace.py",
+      "100644",
+      "blob",
+      "17fe2c973afd615783eac29f97346ccc2479e83a",
+      826
+    ],
+    [
+      "vercel.json",
+      "100644",
+      "blob",
+      "28706bad519245db70508b5567dca28902945bdb",
+      240
+    ]
+  ]
+}
