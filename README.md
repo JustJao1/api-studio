@@ -22,3 +22,18 @@ python run.py
 Open http://127.0.0.1:8765/. The local runner is bound to loopback. Use `python -m unittest discover -s tests -v` for the included tests. The GitHub Actions workflow checks compilation and core behavior. Browser and external integration tests are separate.
 
 [Ownership](OWNERSHIP.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+
+## Engineering evidence / Evidências de engenharia
+
+[Architecture, decisions and bilingual walkthrough / Arquitetura, decisões e demonstração bilíngue](docs/engineering-quality.md).
+
+Measured snapshot / Registro de 28/11/2026:
+
+PT: 12 testes aprovados; 58% de cobertura (linhas e ramificações no escopo instrumentado); contêiner e health check aprovados.
+
+EN: 12 tests passed; 58% branch-inclusive coverage in the instrumented scope; container and health check passed.
+
+[Actual GitHub Actions run / Execução real de CI](https://github.com/JustJao1/api-studio/actions/runs/46110525119).
+
+[Portfolio evidence / Evidências no portfólio](https://justjao1.vercel.app/#engineering).
